@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>CV – Martina Saiz Balada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Martina</h1>
+  <h2>SAIZ BALADA</h2>
+</header>
+
+<main class="layout">
+
+  <!-- Columna esquerra -->
+  <aside class="left">
+    <p class="cv-title">CURRÍCULUM</p>
+    <div class="foto">Foto CV</div>
+  </aside>
+
+  <!-- Columna dreta -->
+  <section class="right">
+
+    <!-- Top: Sobre mi i Experiencia -->
+    <div class="top-right">
+      <section class="box sobre-mi">
+        <h3>Sobre mi</h3>
+        <p>Contingut sobre mi...</p>
+      </section>
+      <section class="box experiencia">
+        <h3>Experiencia previa</h3>
+        <p>Contingut experiencia...</p>
+      </section>
+    </div>
+
+    <!-- Contingut dinàmic (tabs) -->
+    <div class="content box">
+      <section class="tab active" id="idiomes">
+        <h3>Idiomes</h3>
+        <ul>
+          <li>Espanyol</li>
+          <li>Català</li>
+          <li>Francès</li>
+          <li>Anglès</li>
+        </ul>
+      </section>
+
+      <section class="tab" id="herramientas">
+        <h3>Herramientas</h3>
+        <p>Figma · HTML · CSS · Git</p>
+      </section>
+
+      <section class="tab" id="educacio">
+        <h3>Educació</h3>
+        <p>Formació acadèmica</p>
+      </section>
+
+      <section class="tab" id="habilitats">
+        <h3>Habilitats</h3>
+        <p>Creativitat · Treball en equip</p>
+      </section>
+
+      <section class="tab" id="logros">
+        <h3>Logros</h3>
+        <p>Premis i reconeixements</p>
+      </section>
+    </div>
+
+    <!-- Footer de tabs (a baix, alineat a la dreta) -->
+    <nav class="tabs-footer box">
+      <button data-tab="idiomes">Idiomes</button>
+      <button data-tab="herramientas">Herramientas</button>
+      <button data-tab="educacio">Educació</button>
+      <button data-tab="habilitats">Habilitats</button>
+      <button data-tab="logros">Logros</button>
+    </nav>
+
+  </section>
+
+</main>
+
+<script src="mood.js"></script>
+</body>
+</html>

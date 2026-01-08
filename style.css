@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 2px solid black;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* LAYOUT */
+
+.layout {
+  display: flex;
+  gap: 20px; /* separació entre columna esquerra i dreta */
+}
+
+.right {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cv-foto {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  border: 2px solid #555;
+  display: flex;
+  align-items: left;
+  justify-content: center;
+}
+
+.cv-title {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 1;
+  white-space: nowrap; /* evita que talli el text */
+}
+
+/* COLUMNA ESQUERRA */
+.left {
+  width: 30%;
+  position: relative; /* per permetre posicionament absolut del text vertical */
+  display: flex;
+  justify-content: center; /* centra la foto dins de la columna */
+  align-items: center;
+}
+
+.cv-foto {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end; /* foto a la dreta del contenidor */
+  align-items: center;
+}
+
+.cv-title {
+  position: absolute;
+  left: 90px;    /* menys espai, més a prop de la foto */
+  top: 50%;
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 1;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.foto {
+  width: 270px;
+  height: 270px;
+  border: 2px solid #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* COLUMNA DRETA */
+.right {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top-right {
+  display: flex;
+  gap: 20px;
+}
+
+/* CAIXES */
+.box {
+  border: 2px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  flex: 1;
+}
+
+/* TABS */
+.tab {
+  display: none;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.tab.active {
+  display: block;
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* FOOTER TABS */
+.tabs-footer {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.tabs-footer {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap; /* evita que surti fora en pantalles petites */
+}
+
+.tabs-footer button {
+  border: 1px solid black;
+  background: none;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.tabs-footer button.active {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .top-right {
+    flex-direction: column;
+  }
+}
